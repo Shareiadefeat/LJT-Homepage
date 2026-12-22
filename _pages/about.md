@@ -62,19 +62,19 @@ Publications
 3. **On the Universal Truthfulness Hyperplane Inside LLMs** (EMNLP 2024)
    * First author: Junteng Liu
    * Co-authors: Shiqi Chen, Yu Cheng, Junxian He
-   * Code repository: [Universal_Truthfulness_Hyperplane](https://github.com/hkust-nlp/Universal_Truthfulness_Hyperplane)
+   * Code status: Open-sourced - [Universal_Truthfulness_Hyperplane](https://github.com/hkust-nlp/Universal_Truthfulness_Hyperplane)
 
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (ICML 2024)
    * Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
-   * Code repository: [GitHub](https://github.com/hkust-nlp/Activation_Decoding)
+   * Code status: Open-sourced - [GitHub](https://github.com/hkust-nlp/Activation_Decoding)
 
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (NeurIPS 2023)
    * Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
-   * Code repository: [GitHub](https://github.com/hkust-nlp/ceval)
+   * Code status: Open-sourced - [GitHub](https://github.com/hkust-nlp/ceval)
 
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023)
    * Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
-   * Code repository: [GitHub](https://github.com/hkust-nlp/PEM_composition)
+   * Code status: Open-sourced - [GitHub](https://github.com/hkust-nlp/PEM_composition)
 
 Contact Information
 ======
